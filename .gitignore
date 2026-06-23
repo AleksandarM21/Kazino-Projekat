@@ -1,0 +1,20 @@
+# Build artifacts i generisani fajlovi
+x64/
+Debug/
+Release/
+*.exe
+*.pdb
+*.ilk
+*.obj
+
+# Visual Studio IDE fajlovi
+.vs/
+*.vcxproj.user
+*.vcxproj.filters
+*.user
+*.suo
+*.sdf
+*.opensdf
+
+# Ostalo
+*.log
